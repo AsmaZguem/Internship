@@ -26,3 +26,8 @@ coverage/
 dist/
 build/*.log
 electron.exe
+
+*.log
+electron.exe
+ProjectFlask/logs/
+copart-yard-fetcher/node_modules/
