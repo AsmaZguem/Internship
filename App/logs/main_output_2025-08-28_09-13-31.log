@@ -1,0 +1,50 @@
+Starting Copart automation process...
+Starting cookie creation process...
+Cookie creation output: Starting in 3 seconds... Switch to the window with the button.
+Found button at Point(x=498, y=422) with confidence 0.8
+Successfully clicked the button!
+Navigated to Copart login page.
+Error clicking cookie consent button: Message: 
+
+Submitted login.
+Incapsula iframe detected. Launching ocr_click.py.
+Successfully executed ocr_click.py
+Clicked modal close button.
+Cookies saved to copart_cookies.pkl.
+Driver closed successfully.
+Killed Chrome process with PID: 50032
+Killed Chrome process with PID: 88268
+Killed Chrome process with PID: 21956
+Killed Chrome process with PID: 215756
+Killed Chrome process with PID: 105880
+Killed Chrome process with PID: 149816
+Killed Chrome process with PID: 23660
+Ensured only cookie-creation Chrome processes are terminated.
+
+Cookie creation successful
+Starting live auctions process...
+Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 77, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 54, in main
+    if run_open_live_auctions():
+       ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 29, in run_open_live_auctions
+    result = subprocess.run([sys.executable, "openLiveAuctions.py"],
+                          capture_output=True,
+                          text=True,
+                          check=True)
+  File "C:\Python313\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1644, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\threading.py", line 1094, in join
+    self._handle.join(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt

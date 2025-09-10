@@ -1,0 +1,710 @@
+2025-09-10 14:05:09,512 - INFO - Logging setup completed successfully
+2025-09-10 14:05:09,588 - INFO - Starting application at 2025-09-10 15:05:09
+2025-09-10 14:06:19,126 - INFO - Logging setup completed successfully
+2025-09-10 14:06:19,198 - INFO - Starting application at 2025-09-10 15:06:19
+2025-09-10 14:09:49,354 - INFO - Logging setup completed successfully
+2025-09-10 14:09:49,421 - INFO - Starting application at 2025-09-10 15:09:49
+2025-09-10 14:10:00,008 - INFO - Starting run_all_tasks
+2025-09-10 14:10:00,009 - INFO - Validating directories...
+2025-09-10 14:10:00,009 - INFO - All directories validated successfully
+2025-09-10 14:10:00,010 - INFO - Checking for existing Flask server at 14:10:00...
+2025-09-10 14:10:00,011 - INFO - No Flask server found on port 5000 or unable to terminate.
+2025-09-10 14:10:00,012 - INFO - Running fetchYards.js at 14:10:00...
+2025-09-10 14:10:07,805 - INFO - fetchYards.js stderr: 
+2025-09-10 14:11:07,830 - ERROR - Timeout waiting for fetchYards.js completion
+2025-09-10 14:11:07,831 - INFO - All tasks completed at 14:11:07
+2025-09-10 14:15:51,719 - INFO - Logging setup completed successfully
+2025-09-10 14:15:51,719 - INFO - Test file log entry - check refresh_auctions.log
+2025-09-10 14:15:53,828 - INFO - Starting application at 2025-09-10 15:15:53
+2025-09-10 14:16:51,803 - INFO - Starting run_all_tasks
+2025-09-10 14:16:51,804 - INFO - Validating directories...
+2025-09-10 14:16:51,805 - INFO - All directories validated successfully
+2025-09-10 14:16:51,805 - INFO - Checking for existing Flask server at 14:16:51...
+2025-09-10 14:16:51,809 - INFO - No Flask server found on port 5000 or unable to terminate.
+2025-09-10 14:16:51,809 - INFO - Running fetchYards.js at 14:16:51...
+2025-09-10 14:17:05,342 - INFO - fetchYards.js stdout: 🔍 Fetching Copart UK auction data...
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 856 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 856 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 856 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 856 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 856 mins, grace: 60 mins
+Saved 81 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+
+2025-09-10 14:17:05,343 - INFO - fetchYards.js stderr: 
+2025-09-10 14:17:05,354 - INFO - fetchYards.js completed successfully at 14:17:05
+2025-09-10 14:17:05,354 - INFO - Starting flask_app.py at 14:17:05...
+2025-09-10 14:17:05,359 - INFO - flask_app.py process started with PID 7772
+2025-09-10 14:17:10,359 - INFO - flask_app.py started in background at 14:17:10
+2025-09-10 14:17:10,359 - INFO - Running main.py at 14:17:10...
+2025-09-10 14:17:10,360 - INFO - Current directory: C:\Users\UK-CST-09\Desktop\CopartProject\App
+2025-09-10 14:17:10,546 - INFO - main.py stdout: Starting Copart automation process...
+Starting cookie creation process...
+
+2025-09-10 14:17:10,546 - INFO - main.py stderr: Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 77, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 50, in main
+    if run_create_cookie():
+       ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 9, in run_create_cookie
+    result = subprocess.run([sys.executable, "create_cookie.py"],
+                          capture_output=True,
+                          text=True,
+                          check=True)
+  File "C:\Python313\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1644, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\threading.py", line 1094, in join
+    self._handle.join(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt
+
+2025-09-10 14:17:10,547 - ERROR - main.py failed with error code 3221225786
+2025-09-10 14:17:10,547 - INFO - All tasks completed at 14:17:10
+2025-09-10 14:17:12,978 - INFO - Logging setup completed successfully
+2025-09-10 14:17:12,978 - INFO - Test file log entry - check refresh_auctions.log
+2025-09-10 14:17:15,075 - INFO - Starting application at 2025-09-10 15:17:15
+2025-09-10 14:17:28,044 - INFO - Starting run_all_tasks
+2025-09-10 14:17:28,045 - INFO - Validating directories...
+2025-09-10 14:17:28,046 - INFO - All directories validated successfully
+2025-09-10 14:17:28,046 - INFO - Checking for existing Flask server at 14:17:28...
+2025-09-10 14:17:28,048 - INFO - No Flask server found on port 5000 or unable to terminate.
+2025-09-10 14:17:28,048 - INFO - Running fetchYards.js at 14:17:28...
+2025-09-10 14:17:47,783 - INFO - fetchYards.js stdout: 🔍 Fetching Copart UK auction data...
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 857 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 857 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 857 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 857 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 857 mins, grace: 60 mins
+Saved 81 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+
+2025-09-10 14:17:47,783 - INFO - fetchYards.js stderr: 
+2025-09-10 14:17:47,798 - INFO - fetchYards.js completed successfully at 14:17:47
+2025-09-10 14:17:47,798 - INFO - Starting flask_app.py at 14:17:47...
+2025-09-10 14:17:47,802 - INFO - flask_app.py process started with PID 10056
+2025-09-10 14:17:52,803 - INFO - flask_app.py started in background at 14:17:52
+2025-09-10 14:17:52,803 - INFO - Running main.py at 14:17:52...
+2025-09-10 14:17:52,803 - INFO - Current directory: C:\Users\UK-CST-09\Desktop\CopartProject\App
+2025-09-10 14:18:25,123 - INFO - main.py stdout: Starting Copart automation process...
+Starting cookie creation process...
+
+2025-09-10 14:18:25,123 - INFO - main.py stderr: Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 77, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 50, in main
+    if run_create_cookie():
+       ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\main.py", line 9, in run_create_cookie
+    result = subprocess.run([sys.executable, "create_cookie.py"],
+                          capture_output=True,
+                          text=True,
+                          check=True)
+  File "C:\Python313\Lib\subprocess.py", line 556, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1222, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\subprocess.py", line 1644, in _communicate
+    self.stdout_thread.join(self._remaining_time(endtime))
+    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python313\Lib\threading.py", line 1094, in join
+    self._handle.join(timeout)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^
+KeyboardInterrupt
+
+2025-09-10 14:18:25,123 - ERROR - main.py failed with error code 3221225786
+2025-09-10 14:18:25,123 - INFO - All tasks completed at 14:18:25
+2025-09-10 14:18:55,837 - INFO - Logging setup completed successfully
+2025-09-10 14:18:55,837 - INFO - Test file log entry - check refresh_auctions.log
+2025-09-10 14:18:57,940 - INFO - Starting application at 2025-09-10 15:18:57
+2025-09-10 14:19:00,009 - INFO - Starting run_all_tasks
+2025-09-10 14:19:00,010 - INFO - Validating directories...
+2025-09-10 14:19:00,010 - INFO - All directories validated successfully
+2025-09-10 14:19:00,010 - INFO - Checking for existing Flask server at 14:19:00...
+2025-09-10 14:19:00,012 - INFO - No Flask server found on port 5000 or unable to terminate.
+2025-09-10 14:19:00,012 - INFO - Running fetchYards.js at 14:19:00...
+2025-09-10 14:19:28,290 - INFO - fetchYards.js stdout: 🔍 Fetching Copart UK auction data...
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 859 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 859 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 859 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 859 mins, grace: 60 mins
+Saved 81 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+
+2025-09-10 14:19:28,291 - INFO - fetchYards.js stderr: 
+2025-09-10 14:19:28,303 - INFO - fetchYards.js completed successfully at 14:19:28
+2025-09-10 14:19:28,303 - INFO - Starting flask_app.py at 14:19:28...
+2025-09-10 14:19:28,307 - INFO - flask_app.py process started with PID 2788
+2025-09-10 14:19:33,308 - INFO - flask_app.py started in background at 14:19:33
+2025-09-10 14:19:33,309 - INFO - Running main.py at 14:19:33...
+2025-09-10 14:19:33,309 - INFO - Current directory: C:\Users\UK-CST-09\Desktop\CopartProject\App
+2025-09-10 14:32:37,048 - INFO - main.py stdout: Starting Copart automation process...
+Starting cookie creation process...
+Cookie creation output: Navigated to Copart login page.
+Error clicking cookie consent button: Message: 
+
+Submitted login.
+No Incapsula iframe detected.
+Clicked modal close button.
+Cookies saved to copart_cookies.pkl.
+Driver closed successfully.
+Killed Chrome process with PID: 10308
+Killed Chrome process with PID: 7604
+Killed Chrome process with PID: 7668
+Killed Chrome process with PID: 11612
+Killed Chrome process with PID: 14252
+Killed Chrome process with PID: 10716
+Killed Chrome process with PID: 14012
+Ensured only cookie-creation Chrome processes are terminated.
+
+Cookie creation successful
+Starting live auctions process...
+Live auctions output: Current time: 14:20 (860 minutes)
+Found 2 live auctions: ['Corby', 'York']
+Processing: https://www.copart.co.uk/auctionDashboard?auctionDetails=425-A
+Cookies loaded into browser.
+Navigated to https://www.copart.co.uk/auctionDashboard?auctionDetails=425-A
+No Incapsula iframe detected.
+Clicked 'I Agree' button.
+Dashboard loaded successfully.
+Auction dashboard accessed.
+Redirected to https://g2auction.copart.co.uk/g2/auctions.html?siteLanguage=en&appId=g2#425-A
+Redirected to new auction URL successfully.
+JavaScript code injected and executed.
+Processing: https://www.copart.co.uk/auctionDashboard?auctionDetails=425-B
+Cookies loaded into browser.
+Navigated to https://www.copart.co.uk/auctionDashboard?auctionDetails=425-B
+No Incapsula iframe detected.
+Clicked 'I Agree' button.
+Dashboard loaded successfully.
+Auction dashboard accessed.
+Redirected to https://g2auction.copart.co.uk/g2/auctions.html?siteLanguage=en&appId=g2#425-B
+Redirected to new auction URL successfully.
+JavaScript code injected and executed.
+Processing: https://www.copart.co.uk/auctionDashboard?auctionDetails=410-A
+Cookies loaded into browser.
+Navigated to https://www.copart.co.uk/auctionDashboard?auctionDetails=410-A
+No Incapsula iframe detected.
+Clicked 'I Agree' button.
+Dashboard loaded successfully.
+Auction dashboard accessed.
+Redirected to https://g2auction.copart.co.uk/g2/auctions.html?siteLanguage=en&appId=g2#410-A
+Redirected to new auction URL successfully.
+JavaScript code injected and executed.
+Processing: https://www.copart.co.uk/auctionDashboard?auctionDetails=410-B
+Cookies loaded into browser.
+Navigated to https://www.copart.co.uk/auctionDashboard?auctionDetails=410-B
+No Incapsula iframe detected.
+Clicked 'I Agree' button.
+Dashboard loaded successfully.
+Auction dashboard accessed.
+Redirected to https://g2auction.copart.co.uk/g2/auctions.html?siteLanguage=en&appId=g2#410-B
+Redirected to new auction URL successfully.
+JavaScript code injected and executed.
+All auction URLs opened. Polling for auction end or 4 PM to close windows. Press Ctrl+C to stop.
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Still monitoring Yard 425-A
+Still monitoring Yard 425-B
+Still monitoring Yard 410-A
+Still monitoring Yard 410-B
+Closing browser for Yard 425-A (Auction Ended)
+Killed Chrome process with PID: 15872
+Killed Chrome process with PID: 16128
+Killed Chrome process with PID: 3332
+Killed Chrome process with PID: 10500
+Killed Chrome process with PID: 14596
+Killed Chrome process with PID: 11784
+Killed Chrome process with PID: 16392
+Killed Chrome process with PID: 11276
+Killed Chrome process with PID: 2192
+Killed Chrome process with PID: 3092
+Killed Chrome process with PID: 5152
+Killed Chrome process with PID: 4772
+Killed Chrome process with PID: 14756
+Killed Chrome process with PID: 6444
+Killed Chrome process with PID: 6320
+Killed Chrome process with PID: 9904
+Killed Chrome process with PID: 15792
+Killed Chrome process with PID: 10548
+Killed Chrome process with PID: 10044
+Killed Chrome process with PID: 7872
+Killed Chrome process with PID: 14016
+Killed Chrome process with PID: 12868
+Killed Chrome process with PID: 16324
+Killed Chrome process with PID: 10952
+Killed Chrome process with PID: 14024
+Killed Chrome process with PID: 11980
+Killed Chrome process with PID: 15356
+Killed Chrome process with PID: 16332
+Killed Chrome process with PID: 1104
+Killed Chrome process with PID: 15568
+Killed Chrome process with PID: 4180
+Killed Chrome process with PID: 1632
+Killed Chrome process with PID: 6112
+Killed Chrome process with PID: 13412
+Killed Chrome process with PID: 2540
+Killed Chrome process with PID: 16236
+Killed Chrome process with PID: 1396
+Killed Chrome process with PID: 12540
+Killed Chrome process with PID: 13684
+Killed Chrome process with PID: 12408
+Killed Chrome process with PID: 4092
+Error checking auction end for Yard 425-B: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: Unable to receive message from renderer
+  (Session info: chrome=140.0.7339.81); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xd0d2a3+66419]
+	GetHandleVerifier [0x0xd0d2e4+66484]
+	(No symbol) [0x0xae4bd3]
+	(No symbol) [0x0xad5404]
+	(No symbol) [0x0xad513a]
+	(No symbol) [0x0xad3040]
+	(No symbol) [0x0xad3b27]
+	(No symbol) [0x0xae074e]
+	(No symbol) [0x0xaf20f5]
+	(No symbol) [0x0xaf7c96]
+	(No symbol) [0x0xad41a6]
+	(No symbol) [0x0xaf1988]
+	(No symbol) [0x0xb727b0]
+	(No symbol) [0x0xb50e16]
+	(No symbol) [0x0xb225ce]
+	(No symbol) [0x0xb234a4]
+	GetHandleVerifier [0x0xf55ee3+2461619]
+	GetHandleVerifier [0x0xf50f66+2441270]
+	GetHandleVerifier [0x0xd36242+234258]
+	GetHandleVerifier [0x0xd26208+168664]
+	GetHandleVerifier [0x0xd2d1ad+197245]
+	GetHandleVerifier [0x0xd155f8+100040]
+	GetHandleVerifier [0x0xd15792+100450]
+	GetHandleVerifier [0x0xcff74a+10266]
+	BaseThreadInitThunk [0x0x76a7fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x76f582ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x76f5827e+238]
+
+Killed Chrome process with PID: 6112
+Killed Chrome process with PID: 16128
+Killed Chrome process with PID: 16324
+Killed Chrome process with PID: 14596
+Killed Chrome process with PID: 14024
+Killed Chrome process with PID: 11276
+Killed Chrome process with PID: 11980
+Killed Chrome process with PID: 4092
+Killed Chrome process with PID: 15568
+Killed Chrome process with PID: 1396
+Killed Chrome process with PID: 10548
+Killed Chrome process with PID: 15356
+Error checking auction end for Yard 410-A: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.81); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xd0d2a3+66419]
+	GetHandleVerifier [0x0xd0d2e4+66484]
+	(No symbol) [0x0xae4bd3]
+	(No symbol) [0x0xad4070]
+	(No symbol) [0x0xaf277b]
+	(No symbol) [0x0xb57a45]
+	(No symbol) [0x0xb721b9]
+	(No symbol) [0x0xb50e16]
+	(No symbol) [0x0xb225ce]
+	(No symbol) [0x0xb234a4]
+	GetHandleVerifier [0x0xf55ee3+2461619]
+	GetHandleVerifier [0x0xf50f66+2441270]
+	GetHandleVerifier [0x0xd36242+234258]
+	GetHandleVerifier [0x0xd26208+168664]
+	GetHandleVerifier [0x0xd2d1ad+197245]
+	GetHandleVerifier [0x0xd155f8+100040]
+	GetHandleVerifier [0x0xd15792+100450]
+	GetHandleVerifier [0x0xcff74a+10266]
+	BaseThreadInitThunk [0x0x76a7fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x76f582ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x76f5827e+238]
+
+Killed Chrome process with PID: 14596
+Killed Chrome process with PID: 4092
+Killed Chrome process with PID: 1396
+Killed Chrome process with PID: 15356
+Error checking auction end for Yard 410-B: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=140.0.7339.81); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+	GetHandleVerifier [0x0xd0d2a3+66419]
+	GetHandleVerifier [0x0xd0d2e4+66484]
+	(No symbol) [0x0xae4bd3]
+	(No symbol) [0x0xad4070]
+	(No symbol) [0x0xaf277b]
+	(No symbol) [0x0xb57a45]
+	(No symbol) [0x0xb721b9]
+	(No symbol) [0x0xb50e16]
+	(No symbol) [0x0xb225ce]
+	(No symbol) [0x0xb234a4]
+	GetHandleVerifier [0x0xf55ee3+2461619]
+	GetHandleVerifier [0x0xf50f66+2441270]
+	GetHandleVerifier [0x0xd36242+234258]
+	GetHandleVerifier [0x0xd26208+168664]
+	GetHandleVerifier [0x0xd2d1ad+197245]
+	GetHandleVerifier [0x0xd155f8+100040]
+	GetHandleVerifier [0x0xd15792+100450]
+	GetHandleVerifier [0x0xcff74a+10266]
+	BaseThreadInitThunk [0x0x76a7fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x76f582ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x76f5827e+238]
+
+Killed Chrome process with PID: 1396
+
+Detected window messages in output.
+All windows successfully closed (subprocess completed).
+Launching Update.py to process auction data...
+Update.py output: Deleted: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Deleted: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Deleted: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Deleted: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_in_progress.json
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\402_Sandtoft_2025-08-22_total_vehicles_536.json (no corresponding updated file found)
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_total_vehicles_457.json (no corresponding updated file found)
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_total_vehicles_368.json (no corresponding updated file found)
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\410_York_2025-08-22_total_vehicles_270.json (no corresponding updated file found)
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_total_vehicles_421.json (no corresponding updated file found)
+Keeping: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_total_vehicles_75.json (no corresponding updated file found)
+Skipping file with unexpected name format: 401_Sandy_2025-07-16_total_vehicles_462_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-07-21_total_vehicles_572_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-11_total_vehicles_578_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-13_total_vehicles_561_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-18_total_vehicles_604_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-20_total_vehicles_338_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-25_total_vehicles_533_updated.json
+Skipping file with unexpected name format: 401_Sandy_2025-08-27_total_vehicles_383_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-01_total_vehicles_476_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-05_total_vehicles_407_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-08_total_vehicles_566_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-12_total_vehicles_474_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-15_total_vehicles_637_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-19_total_vehicles_510_updated.json
+No CSV files found for yard 402 and date 2025-09-10
+No data to update for C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\402_Sandtoft_2025-08-22_total_vehicles_536.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-26_total_vehicles_190_updated.json
+Skipping file with unexpected name format: 402_Sandtoft_2025-08-26_total_vehicles_191_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-07-29_total_vehicles_420_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-01_total_vehicles_411_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-05_total_vehicles_381_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-08_total_vehicles_454_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-12_total_vehicles_457_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-15_total_vehicles_458_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-19_total_vehicles_458_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-22_total_vehicles_457_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-26_total_vehicles_273_updated.json
+Skipping file with unexpected name format: 403_Sandwich_2025-08-26_total_vehicles_274_updated.json
+No CSV files found for yard 403 and date 2025-09-10
+No data to update for C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_total_vehicles_457.json
+Skipping file with unexpected name format: 404_Westbury_2025-07-25_total_vehicles_364_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-07-29_total_vehicles_297_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-01_total_vehicles_333_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-05_total_vehicles_197_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-08_total_vehicles_390_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-12_total_vehicles_251_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-15_total_vehicles_399_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-19_total_vehicles_285_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-22_total_vehicles_345_updated.json
+Skipping file with unexpected name format: 404_Westbury_2025-08-26_total_vehicles_124_updated.json
+No CSV files found for yard 404 and date 2025-09-10
+No data to update for C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_total_vehicles_368.json
+Skipping file with unexpected name format: 405_Chester_2025-08-01_total_vehicles_358_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-05_total_vehicles_362_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-08_total_vehicles_398_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-12_total_vehicles_345_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-15_total_vehicles_462_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-19_total_vehicles_352_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-22_total_vehicles_447_updated.json
+Skipping file with unexpected name format: 405_Chester_2025-08-26_total_vehicles_140_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-07-21_total_vehicles_220_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-07-31_total_vehicles_218_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-04_total_vehicles_204_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-07_total_vehicles_281_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-11_total_vehicles_202_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-18_total_vehicles_199_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-21_total_vehicles_239_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-25_total_vehicles_146_updated.json
+Skipping file with unexpected name format: 407_Rochford_2025-08-28_total_vehicles_253_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-07-21_total_vehicles_271_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-07-23_total_vehicles_183_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-07-28_total_vehicles_249_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-04_total_vehicles_209_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-06_total_vehicles_169_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-11_total_vehicles_240_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-13_total_vehicles_176_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-18_total_vehicles_257_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-20_total_vehicles_192_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-25_total_vehicles_226_updated.json
+Skipping file with unexpected name format: 408_Wisbech_2025-08-27_total_vehicles_200_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-07-31_total_vehicles_142_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-05_total_vehicles_295_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-07_total_vehicles_217_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-12_total_vehicles_312_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-19_total_vehicles_352_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-21_total_vehicles_210_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-26_total_vehicles_214_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-26_total_vehicles_215_updated.json
+Skipping file with unexpected name format: 409_Peterlee_2025-08-28_total_vehicles_232_updated.json
+Skipping file with unexpected name format: 410_York_2025-07-23_total_vehicles_329_updated.json
+Skipping file with unexpected name format: 410_York_2025-07-25_total_vehicles_248_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-01_total_vehicles_179_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-06_total_vehicles_351_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-08_total_vehicles_220_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-13_total_vehicles_407_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-15_total_vehicles_248_updated.json
+Updated JSON file saved as: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\410_York_2025-08-22_total_vehicles_270_updated.json
+Skipping file with unexpected name format: 410_York_2025-08-27_total_vehicles_277_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-07-21_total_vehicles_228_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-07-31_total_vehicles_203_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-07_total_vehicles_298_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-11_total_vehicles_238_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-18_total_vehicles_213_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-21_total_vehicles_314_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-25_total_vehicles_147_updated.json
+Skipping file with unexpected name format: 412_Whitburn_2025-08-28_total_vehicles_300_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-07-16_total_vehicles_473_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-07-21_total_vehicles_589_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-08-11_total_vehicles_514_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-08-13_total_vehicles_489_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-08-18_total_vehicles_552_updated.json
+Skipping file with unexpected name format: 415_Bristol_2025-08-20_total_vehicles_453_updated.json
+No CSV files found for yard 415 and date 2025-09-10
+No data to update for C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_total_vehicles_421.json
+Skipping file with unexpected name format: 415_Bristol_2025-08-27_total_vehicles_522_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-07-16_total_vehicles_126_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-07-23_total_vehicles_139_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-07-25_total_vehicles_79_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-01_total_vehicles_75_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-08_total_vehicles_57_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-13_total_vehicles_134_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-15_total_vehicles_101_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-20_total_vehicles_129_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-22_total_vehicles_78_updated.json
+Skipping file with unexpected name format: 416_Colchester_2025-08-27_total_vehicles_111_updated.json
+No CSV files found for yard 416 and date 2025-09-10
+No data to update for C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_total_vehicles_75.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-07-21_total_vehicles_446_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-07-31_total_vehicles_314_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-04_total_vehicles_344_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-07_total_vehicles_494_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-11_total_vehicles_410_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-18_total_vehicles_494_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-21_total_vehicles_498_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-25_total_vehicles_357_updated.json
+Skipping file with unexpected name format: 419_Wolverhampton_2025-08-28_total_vehicles_514_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-07-21_total_vehicles_217_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-07-31_total_vehicles_200_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-04_total_vehicles_239_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-07_total_vehicles_274_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-11_total_vehicles_273_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-14_total_vehicles_271_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-18_total_vehicles_280_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-21_total_vehicles_275_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-25_total_vehicles_272_updated.json
+Skipping file with unexpected name format: 421_Newbury_2025-08-28_total_vehicles_276_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-07-24_total_vehicles_105_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-07-29_total_vehicles_102_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-07-31_total_vehicles_43_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-05_total_vehicles_117_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-07_total_vehicles_96_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-12_total_vehicles_99_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-19_total_vehicles_101_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-21_total_vehicles_63_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-26_total_vehicles_60_updated.json
+Skipping file with unexpected name format: 422_Belfast_2025-08-28_total_vehicles_82_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-07-24_total_vehicles_143_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-07-29_total_vehicles_181_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-07-31_total_vehicles_53_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-07-31_total_vehicles_54_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-05_total_vehicles_147_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-07_total_vehicles_122_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-12_total_vehicles_140_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-14_total_vehicles_108_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-19_total_vehicles_145_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-21_total_vehicles_96_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-26_total_vehicles_122_updated.json
+Skipping file with unexpected name format: 423_Gloucester_2025-08-28_total_vehicles_120_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-07-21_total_vehicles_211_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-07-31_total_vehicles_168_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-04_total_vehicles_204_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-07_total_vehicles_247_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-11_total_vehicles_198_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-18_total_vehicles_215_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-21_total_vehicles_277_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-25_total_vehicles_205_updated.json
+Skipping file with unexpected name format: 424_East Kilbride_2025-08-28_total_vehicles_288_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-07-23_total_vehicles_263_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-07-25_total_vehicles_163_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-01_total_vehicles_150_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-06_total_vehicles_271_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-08_total_vehicles_146_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-13_total_vehicles_267_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-15_total_vehicles_181_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-20_total_vehicles_272_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-22_total_vehicles_152_updated.json
+Skipping file with unexpected name format: 425_Corby_2025-08-27_total_vehicles_228_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-07-16_total_vehicles_147_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-07-21_total_vehicles_226_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-07-23_total_vehicles_169_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-07-28_total_vehicles_239_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-04_total_vehicles_177_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-06_total_vehicles_144_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-11_total_vehicles_196_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-13_total_vehicles_158_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-18_total_vehicles_215_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-20_total_vehicles_160_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-25_total_vehicles_184_updated.json
+Skipping file with unexpected name format: 428_St Helens_2025-08-27_total_vehicles_162_updated.json
+Skipping file with unexpected name format: 873_Heavy Equipment_2025-07-16_total_vehicles_61_updated.json
+Skipping file with unexpected name format: 873_Heavy Equipment_2025-08-20_total_vehicles_62_updated.json
+Skipping file with unexpected name format: 873_Heavy Equipment_2025-08-27_total_vehicles_64_updated.json
+Skipping file with unexpected name format: copart_auctions.json
+No updated JSON files found for date 2025-09-10
+
+Update.py completed successfully.
+Copart automation process completed.
+
+2025-09-10 14:32:37,049 - INFO - main.py stderr: 
+2025-09-10 14:32:37,049 - INFO - main.py completed successfully at 14:32:37
+2025-09-10 14:32:37,049 - INFO - All tasks completed at 14:32:37

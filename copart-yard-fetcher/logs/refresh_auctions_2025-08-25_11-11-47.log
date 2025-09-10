@@ -1,0 +1,124 @@
+2025-08-25 11:11:47,070 - INFO - Logging initialized
+2025-08-25 11:11:47,071 - INFO - Checking for existing Flask server on port 5000...
+2025-08-25 11:11:47,072 - INFO - No process found on port 5000
+2025-08-25 11:11:47,073 - INFO - Running fetchYards.js...
+2025-08-25 11:11:47,092 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.141:5001
+2025-08-25 11:11:47,101 - INFO - [33mPress CTRL+C to quit[0m
+🔍 Fetching Copart UK auction data...
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 671 mins, grace: 40 mins
+Error fetching auction data: HTTP Error (auctionsCalendarList): 500
+2025-08-25 11:13:58,116 - ERROR - Timeout waiting for fetchYards.js completion
+2025-08-25 11:13:58,117 - WARNING - fetchYards.js failed, continuing with remaining tasks
+2025-08-25 11:13:58,118 - INFO - Starting flask_app.py...
+2025-08-25 11:13:58,152 - INFO - Waiting for Flask server to initialize...
+2025-08-25 11:14:03,153 - INFO - flask_app.py started in background
+2025-08-25 11:14:03,155 - INFO - Running main.py...
+2025-08-25 11:15:12,245 - INFO - main.py output: Starting Copart automation process...
+Starting cookie creation process...
+Error running create_cookie.py: Command '['C:\\Python313\\python.exe', 'create_cookie.py']' returned non-zero exit status 1.
+Error output: Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\create_cookie.py", line 29, in <module>
+    driver = uc.Chrome()
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 466, in __init__
+    super(Chrome, self).__init__(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        service=service,
+        ^^^^^^^^^^^^^^^^
+        options=options,
+        ^^^^^^^^^^^^^^^^
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\chrome\webdriver.py", line 47, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\chromium\webdriver.py", line 69, in __init__
+    super().__init__(command_executor=executor, options=options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 261, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 724, in start_session
+    super(selenium.webdriver.chrome.webdriver.WebDriver, self).start_session(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        capabilities
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 362, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 454, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:52920
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x86ffc3+65331]
+	GetHandleVerifier [0x0x870004+65396]
+	(No symbol) [0x0x663dc0]
+	(No symbol) [0x0x657cea]
+	(No symbol) [0x0x69cf06]
+	(No symbol) [0x0x6933df]
+	(No symbol) [0x0x693216]
+	(No symbol) [0x0x6dcfc2]
+	(No symbol) [0x0x6dc8da]
+	(No symbol) [0x0x6d12d6]
+	(No symbol) [0x0x6a0910]
+	(No symbol) [0x0x6a1784]
+	GetHandleVerifier [0x0xab38b3+2439203]
+	GetHandleVerifier [0x0xaaeae2+2419282]
+	GetHandleVerifier [0x0x89712a+225434]
+	GetHandleVerifier [0x0x886e08+159096]
+	GetHandleVerifier [0x0x88dd5d+187597]
+	GetHandleVerifier [0x0x877ad8+96840]
+	GetHandleVerifier [0x0x877c62+97234]
+	GetHandleVerifier [0x0x86277a+9962]
+	BaseThreadInitThunk [0x0x7591fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x76fe82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x76fe827e+238]
+
+Exception ignored in: <function Chrome.__del__ at 0x0000026FE1AE58A0>
+Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 843, in __del__
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 798, in quit
+OSError: [WinError 6] The handle is invalid
+
+Aborting: Cookie creation failed.
+
+2025-08-25 11:15:12,250 - INFO - main.py completed successfully
+2025-08-25 11:15:12,250 - INFO - All tasks completed
+2025-08-25 11:15:12,250 - INFO - Starting scheduled task

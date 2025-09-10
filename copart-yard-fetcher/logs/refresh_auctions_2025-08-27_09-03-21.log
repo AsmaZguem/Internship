@@ -1,0 +1,37 @@
+2025-08-27 09:03:21,561 - INFO - Logging initialized
+2025-08-27 09:03:21,561 - INFO - Checking for existing Flask server on port 5000...
+2025-08-27 09:03:21,563 - INFO - No process found on port 5000
+2025-08-27 09:03:21,563 - INFO - Running fetchYards.js...
+2025-08-27 09:03:21,608 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.12.141:5001
+2025-08-27 09:03:21,610 - INFO - [33mPress CTRL+C to quit[0m
+🔍 Fetching Copart UK auction data...
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 543 mins, grace: 60 mins
+Saved 83 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+2025-08-27 09:03:56,083 - INFO - fetchYards.js completed successfully
+2025-08-27 09:03:56,083 - INFO - Starting flask_app.py...
+2025-08-27 09:03:56,088 - INFO - Waiting for Flask server to initialize...
+2025-08-27 09:04:01,089 - INFO - flask_app.py started in background
+2025-08-27 09:04:01,089 - INFO - Running main.py...
+2025-08-27 09:09:01,114 - ERROR - Error running main.py: Command '['C:\\Python313\\python.exe', 'main.py']' timed out after 300 seconds
+2025-08-27 09:09:01,114 - INFO - All tasks completed
+2025-08-27 09:13:01,119 - INFO - Starting scheduled task

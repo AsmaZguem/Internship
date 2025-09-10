@@ -1,0 +1,244 @@
+Running fetchYards.js at  7:07:09.52... 
+🔍 Fetching Copart UK auction data...
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 60 mins
+Saved 77 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+fetchYards.js completed successfully at  7:07:19.97 
+Extracting yard numbers for 2025-08-29... 
+416
+403
+404
+405
+425
+402
+410
+Appending yard number: 416 
+Appending yard number: 403 
+Appending yard number: 404 
+Appending yard number: 405 
+Appending yard number: 425 
+Appending yard number: 402 
+Appending yard number: 410 
+Debug: YARD_LIST after processing: " 416 403 404 405 425 402 410" 
+Yard numbers extracted:  416 403 404 405 425 402 410 
+Starting scrape for yard 416 on 2025-08-29 at  7:07:20.78... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_total_vehicles_75.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\416_Colchester_2025-08-29_total_vehicles_75.json
+Scraping for yard 416 completed at  7:07:20.78 
+Starting scrape for yard 403 on 2025-08-29 at  7:07:20.78... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 16, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 17, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 18, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 19, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 20, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 21, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Fetching Page: 22, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_total_vehicles_457.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\403_Sandwich_2025-08-29_total_vehicles_457.json
+Scraping for yard 403 completed at  7:07:20.78 
+Starting scrape for yard 404 on 2025-08-29 at  7:07:20.78... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 16, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 17, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Fetching Page: 18, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_total_vehicles_368.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\404_Westbury_2025-08-29_total_vehicles_368.json
+Scraping for yard 404 completed at  7:07:20.78 
+Starting scrape for yard 405 on 2025-08-29 at  7:07:20.78... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\405_Chester_2025-08-29_in_progress.json
+Attempt 1 failed: HTTP Error: 403
+[progress-update] Attempt 1 failed. Retrying... (2/4)
+Retrying... (2/4)
+Attempt 2 failed: HTTP Error: 403
+[progress-update] Attempt 2 failed. Retrying... (3/4)
+Retrying... (3/4)
+Attempt 3 failed: HTTP Error: 403
+[progress-update] Attempt 3 failed. Retrying... (4/4)
+Retrying... (4/4)
+Attempt 4 failed: HTTP Error: 403
+[progress-update] Attempt 4 failed. Retrying... (5/4)
+[progress-update] Failed after 4 attempts: HTTP Error: 403
+Error: Failed after 4 attempts: HTTP Error: 403
+[progress-update] Error: Failed after 4 attempts: HTTP Error: 403
+Scraping for yard 405 completed at  7:07:20.78 
+Starting scrape for yard 425 on 2025-08-29 at  7:07:20.78... 
+Attempt 1 failed: HTTP Error: 403
+[progress-update] Attempt 1 failed. Retrying... (2/4)
+Retrying... (2/4)
+Attempt 2 failed: HTTP Error: 403
+[progress-update] Attempt 2 failed. Retrying... (3/4)
+Retrying... (3/4)
+Attempt 3 failed: HTTP Error: 403
+[progress-update] Attempt 3 failed. Retrying... (4/4)
+Retrying... (4/4)
+Attempt 4 failed: HTTP Error: 403
+[progress-update] Attempt 4 failed. Retrying... (5/4)
+[progress-update] Failed after 4 attempts: HTTP Error: 403
+Error: Failed after 4 attempts: HTTP Error: 403
+[progress-update] Error: Failed after 4 attempts: HTTP Error: 403
+Scraping for yard 425 completed at  7:07:20.78 
+Starting scrape for yard 402 on 2025-08-29 at  7:07:20.78... 
+Attempt 1 failed: HTTP Error: 403
+[progress-update] Attempt 1 failed. Retrying... (2/4)
+Retrying... (2/4)
+Attempt 2 failed: HTTP Error: 403
+[progress-update] Attempt 2 failed. Retrying... (3/4)
+Retrying... (3/4)
+Attempt 3 failed: HTTP Error: 403
+[progress-update] Attempt 3 failed. Retrying... (4/4)
+Retrying... (4/4)
+Attempt 4 failed: HTTP Error: 403
+[progress-update] Attempt 4 failed. Retrying... (5/4)
+[progress-update] Failed after 4 attempts: HTTP Error: 403
+Error: Failed after 4 attempts: HTTP Error: 403
+[progress-update] Error: Failed after 4 attempts: HTTP Error: 403
+Scraping for yard 402 completed at  7:07:20.78 
+Starting scrape for yard 410 on 2025-08-29 at  7:07:20.78... 
+Attempt 1 failed: HTTP Error: 403
+[progress-update] Attempt 1 failed. Retrying... (2/4)
+Retrying... (2/4)
+Attempt 2 failed: HTTP Error: 403
+[progress-update] Attempt 2 failed. Retrying... (3/4)
+Retrying... (3/4)
+Attempt 3 failed: HTTP Error: 403
+[progress-update] Attempt 3 failed. Retrying... (4/4)
+Retrying... (4/4)
+Attempt 4 failed: HTTP Error: 403
+[progress-update] Attempt 4 failed. Retrying... (5/4)
+[progress-update] Failed after 4 attempts: HTTP Error: 403
+Error: Failed after 4 attempts: HTTP Error: 403
+[progress-update] Error: Failed after 4 attempts: HTTP Error: 403
+Scraping for yard 410 completed at  7:07:20.78 
+All tasks completed at  7:32:53.83 

@@ -1,0 +1,347 @@
+Running fetchYards.js at  7:07:10.01... 
+🔍 Fetching Copart UK auction data...
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 10:00 AM CET (600 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Comparing saleTime: 12:30 PM CET (750 mins) with current: 427 mins, grace: 40 mins
+Saved 87 Copart UK auctions to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\copart_auctions.json
+fetchYards.js completed successfully at  7:07:36.00 
+Extracting yard numbers for 2025-08-25... 
+415
+421
+407
+401
+424
+428
+412
+408
+419
+Appending yard number: 415 
+Appending yard number: 421 
+Appending yard number: 407 
+Appending yard number: 401 
+Appending yard number: 424 
+Appending yard number: 428 
+Appending yard number: 412 
+Appending yard number: 408 
+Appending yard number: 419 
+Debug: YARD_LIST after processing: " 415 421 407 401 424 428 412 408 419" 
+Yard numbers extracted:  415 421 407 401 424 428 412 408 419 
+Starting scrape for yard 415 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 16, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 17, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 18, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 19, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 20, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Fetching Page: 21, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_total_vehicles_421.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\415_Bristol_2025-08-25_total_vehicles_421.json
+Scraping for yard 415 completed at  7:07:36.74 
+Starting scrape for yard 421 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_total_vehicles_272.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\421_Newbury_2025-08-25_total_vehicles_272.json
+Scraping for yard 421 completed at  7:07:36.74 
+Starting scrape for yard 407 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_total_vehicles_146.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\407_Rochford_2025-08-25_total_vehicles_146.json
+Scraping for yard 407 completed at  7:07:36.74 
+Starting scrape for yard 401 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 16, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 17, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 18, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 19, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 20, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 21, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 22, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 23, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 24, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 25, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Fetching Page: 26, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_total_vehicles_533.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\401_Sandy_2025-08-25_total_vehicles_533.json
+Scraping for yard 401 completed at  7:07:36.74 
+Starting scrape for yard 424 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_total_vehicles_205.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\424_East Kilbride_2025-08-25_total_vehicles_205.json
+Scraping for yard 424 completed at  7:07:36.74 
+Starting scrape for yard 428 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_total_vehicles_184.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\428_St Helens_2025-08-25_total_vehicles_184.json
+Scraping for yard 428 completed at  7:07:36.74 
+Starting scrape for yard 412 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_total_vehicles_147.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\412_Whitburn_2025-08-25_total_vehicles_147.json
+Scraping for yard 412 completed at  7:07:36.74 
+Starting scrape for yard 408 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_total_vehicles_226.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\408_Wisbech_2025-08-25_total_vehicles_226.json
+Scraping for yard 408 completed at  7:07:36.74 
+Starting scrape for yard 419 on 2025-08-25 at  7:07:36.74... 
+Fetching Page: 0, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 1, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 2, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 3, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 4, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 5, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 6, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 7, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 8, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 9, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 10, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 11, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 12, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 13, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 14, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 15, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 16, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Fetching Page: 17, Size: 20
+Incremental save to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_in_progress.json
+Data saved to C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_total_vehicles_357.json
+[json-created] JSON file created: C:\Users\UK-CST-09\Desktop\CopartProject\copart-yard-fetcher\data\419_Wolverhampton_2025-08-25_total_vehicles_357.json
+Scraping for yard 419 completed at  7:07:36.74 
+All tasks completed at  8:07:46.76 

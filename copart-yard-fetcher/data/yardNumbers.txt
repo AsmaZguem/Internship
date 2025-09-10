@@ -1,0 +1,19 @@
+Belfast:422
+Corby:425
+Peterlee:409
+Sandy:401
+Wisbech:408
+Bristol:415
+East Kilbride:424
+Rochford:407
+St Helens:428
+Wolverhampton:419
+Chester:405
+Gloucester:423
+Sandtoft:402
+Westbury:404
+York:410
+Colchester:416
+Newbury:421
+Sandwich:403
+Whitburn:412

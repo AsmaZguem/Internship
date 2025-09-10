@@ -1,0 +1,1627 @@
+[
+  {
+    "auctionId": null,
+    "saleName": "York",
+    "yards": [
+      {
+        "name": "York",
+        "number": 410,
+        "lane": "A",
+        "laneDesc": "LANE A"
+      },
+      {
+        "name": "York",
+        "number": 410,
+        "lane": "B",
+        "laneDesc": "LANE B"
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": true,
+    "salePlatform": "COPART_UK"
+  },
+  {
+    "auctionId": 11113439,
+    "saleName": "Sandtoft",
+    "yards": [
+      {
+        "number": 402,
+        "name": "Sandtoft",
+        "mileAway": 0,
+        "numberStr": "402",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758610800000,
+      "dateAsInt": 20250923
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113495,
+    "saleName": "Sandtoft",
+    "yards": [
+      {
+        "number": 402,
+        "name": "Sandtoft",
+        "mileAway": 0,
+        "numberStr": "402",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758870000000,
+      "dateAsInt": 20250926
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114271,
+    "saleName": "Whitburn",
+    "yards": [
+      {
+        "number": 412,
+        "name": "Whitburn",
+        "mileAway": 0,
+        "numberStr": "412",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114219,
+    "saleName": "York",
+    "yards": [
+      {
+        "number": 410,
+        "name": "York",
+        "mileAway": 0,
+        "numberStr": "410",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114215,
+    "saleName": "York",
+    "yards": [
+      {
+        "number": 410,
+        "name": "York",
+        "mileAway": 0,
+        "numberStr": "410",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114163,
+    "saleName": "York",
+    "yards": [
+      {
+        "number": 410,
+        "name": "York",
+        "mileAway": 0,
+        "numberStr": "410",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114327,
+    "saleName": "Whitburn",
+    "yards": [
+      {
+        "number": 412,
+        "name": "Whitburn",
+        "mileAway": 0,
+        "numberStr": "412",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758783600000,
+      "dateAsInt": 20250925
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114059,
+    "saleName": "Peterlee",
+    "yards": [
+      {
+        "number": 409,
+        "name": "Peterlee",
+        "mileAway": 0,
+        "numberStr": "409",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114423,
+    "saleName": "Bristol",
+    "yards": [
+      {
+        "number": 415,
+        "name": "Bristol",
+        "mileAway": 0,
+        "numberStr": "415",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114115,
+    "saleName": "Peterlee",
+    "yards": [
+      {
+        "number": 409,
+        "name": "Peterlee",
+        "mileAway": 0,
+        "numberStr": "409",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114167,
+    "saleName": "York",
+    "yards": [
+      {
+        "number": 410,
+        "name": "York",
+        "mileAway": 0,
+        "numberStr": "410",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758697200000,
+      "dateAsInt": 20250924
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114111,
+    "saleName": "Peterlee",
+    "yards": [
+      {
+        "number": 409,
+        "name": "Peterlee",
+        "mileAway": 0,
+        "numberStr": "409",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113855,
+    "saleName": "Rochford",
+    "yards": [
+      {
+        "number": 407,
+        "name": "Rochford",
+        "mileAway": 0,
+        "numberStr": "407",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113647,
+    "saleName": "Westbury",
+    "yards": [
+      {
+        "number": 404,
+        "name": "Westbury",
+        "mileAway": 0,
+        "numberStr": "404",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758610800000,
+      "dateAsInt": 20250923
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114427,
+    "saleName": "Bristol",
+    "yards": [
+      {
+        "number": 415,
+        "name": "Bristol",
+        "mileAway": 0,
+        "numberStr": "415",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114371,
+    "saleName": "Bristol",
+    "yards": [
+      {
+        "number": 415,
+        "name": "Bristol",
+        "mileAway": 0,
+        "numberStr": "415",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114063,
+    "saleName": "Peterlee",
+    "yards": [
+      {
+        "number": 409,
+        "name": "Peterlee",
+        "mileAway": 0,
+        "numberStr": "409",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758610800000,
+      "dateAsInt": 20250923
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114431,
+    "saleName": "Bristol",
+    "yards": [
+      {
+        "number": 415,
+        "name": "Bristol",
+        "mileAway": 0,
+        "numberStr": "415",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758697200000,
+      "dateAsInt": 20250924
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113487,
+    "saleName": "Sandtoft",
+    "yards": [
+      {
+        "number": 402,
+        "name": "Sandtoft",
+        "mileAway": 0,
+        "numberStr": "402",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114375,
+    "saleName": "Bristol",
+    "yards": [
+      {
+        "number": 415,
+        "name": "Bristol",
+        "mileAway": 0,
+        "numberStr": "415",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113907,
+    "saleName": "Rochford",
+    "yards": [
+      {
+        "number": 407,
+        "name": "Rochford",
+        "mileAway": 0,
+        "numberStr": "407",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113903,
+    "saleName": "Rochford",
+    "yards": [
+      {
+        "number": 407,
+        "name": "Rochford",
+        "mileAway": 0,
+        "numberStr": "407",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113851,
+    "saleName": "Rochford",
+    "yards": [
+      {
+        "number": 407,
+        "name": "Rochford",
+        "mileAway": 0,
+        "numberStr": "407",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113435,
+    "saleName": "Sandtoft",
+    "yards": [
+      {
+        "number": 402,
+        "name": "Sandtoft",
+        "mileAway": 0,
+        "numberStr": "402",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113491,
+    "saleName": "Sandtoft",
+    "yards": [
+      {
+        "number": 402,
+        "name": "Sandtoft",
+        "mileAway": 0,
+        "numberStr": "402",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11290321,
+    "saleName": "Gloucester",
+    "yards": [
+      {
+        "number": 423,
+        "name": "Gloucester",
+        "mileAway": 0,
+        "numberStr": "423",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113751,
+    "saleName": "Chester",
+    "yards": [
+      {
+        "number": 405,
+        "name": "Chester",
+        "mileAway": 0,
+        "numberStr": "405",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758610800000,
+      "dateAsInt": 20250923
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11290373,
+    "saleName": "Gloucester",
+    "yards": [
+      {
+        "number": 423,
+        "name": "Gloucester",
+        "mileAway": 0,
+        "numberStr": "423",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11290369,
+    "saleName": "Gloucester",
+    "yards": [
+      {
+        "number": 423,
+        "name": "Gloucester",
+        "mileAway": 0,
+        "numberStr": "423",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113699,
+    "saleName": "Westbury",
+    "yards": [
+      {
+        "number": 404,
+        "name": "Westbury",
+        "mileAway": 0,
+        "numberStr": "404",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113799,
+    "saleName": "Chester",
+    "yards": [
+      {
+        "number": 405,
+        "name": "Chester",
+        "mileAway": 0,
+        "numberStr": "405",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113643,
+    "saleName": "Westbury",
+    "yards": [
+      {
+        "number": 404,
+        "name": "Westbury",
+        "mileAway": 0,
+        "numberStr": "404",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113695,
+    "saleName": "Westbury",
+    "yards": [
+      {
+        "number": 404,
+        "name": "Westbury",
+        "mileAway": 0,
+        "numberStr": "404",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113803,
+    "saleName": "Chester",
+    "yards": [
+      {
+        "number": 405,
+        "name": "Chester",
+        "mileAway": 0,
+        "numberStr": "405",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113747,
+    "saleName": "Chester",
+    "yards": [
+      {
+        "number": 405,
+        "name": "Chester",
+        "mileAway": 0,
+        "numberStr": "405",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114007,
+    "saleName": "Wisbech",
+    "yards": [
+      {
+        "number": 408,
+        "name": "Wisbech",
+        "mileAway": 0,
+        "numberStr": "408",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114011,
+    "saleName": "Wisbech",
+    "yards": [
+      {
+        "number": 408,
+        "name": "Wisbech",
+        "mileAway": 0,
+        "numberStr": "408",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113955,
+    "saleName": "Wisbech",
+    "yards": [
+      {
+        "number": 408,
+        "name": "Wisbech",
+        "mileAway": 0,
+        "numberStr": "408",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113959,
+    "saleName": "Wisbech",
+    "yards": [
+      {
+        "number": 408,
+        "name": "Wisbech",
+        "mileAway": 0,
+        "numberStr": "408",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113383,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113331,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113387,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114475,
+    "saleName": "Colchester",
+    "yards": [
+      {
+        "number": 416,
+        "name": "Colchester",
+        "mileAway": 0,
+        "numberStr": "416",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113335,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113391,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758697200000,
+      "dateAsInt": 20250924
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113339,
+    "saleName": "Sandy",
+    "yards": [
+      {
+        "number": 401,
+        "name": "Sandy",
+        "mileAway": 0,
+        "numberStr": "401",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1759129200000,
+      "dateAsInt": 20250929
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114527,
+    "saleName": "Colchester",
+    "yards": [
+      {
+        "number": 416,
+        "name": "Colchester",
+        "mileAway": 0,
+        "numberStr": "416",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114471,
+    "saleName": "Colchester",
+    "yards": [
+      {
+        "number": 416,
+        "name": "Colchester",
+        "mileAway": 0,
+        "numberStr": "416",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115095,
+    "saleName": "St Helens",
+    "yards": [
+      {
+        "number": 428,
+        "name": "St Helens",
+        "mileAway": 0,
+        "numberStr": "428",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114943,
+    "saleName": "East Kilbride",
+    "yards": [
+      {
+        "number": 424,
+        "name": "East Kilbride",
+        "mileAway": 0,
+        "numberStr": "424",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114739,
+    "saleName": "Newbury",
+    "yards": [
+      {
+        "number": 421,
+        "name": "Newbury",
+        "mileAway": 0,
+        "numberStr": "421",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114947,
+    "saleName": "East Kilbride",
+    "yards": [
+      {
+        "number": 424,
+        "name": "East Kilbride",
+        "mileAway": 0,
+        "numberStr": "424",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114891,
+    "saleName": "East Kilbride",
+    "yards": [
+      {
+        "number": 424,
+        "name": "East Kilbride",
+        "mileAway": 0,
+        "numberStr": "424",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114735,
+    "saleName": "Newbury",
+    "yards": [
+      {
+        "number": 421,
+        "name": "Newbury",
+        "mileAway": 0,
+        "numberStr": "421",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114683,
+    "saleName": "Newbury",
+    "yards": [
+      {
+        "number": 421,
+        "name": "Newbury",
+        "mileAway": 0,
+        "numberStr": "421",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114687,
+    "saleName": "Newbury",
+    "yards": [
+      {
+        "number": 421,
+        "name": "Newbury",
+        "mileAway": 0,
+        "numberStr": "421",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758524400000,
+      "dateAsInt": 20250922
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 10936967,
+    "saleName": "Heavy Equipment",
+    "yards": [
+      {
+        "number": 873,
+        "name": "Heavy Equipment",
+        "mileAway": 0,
+        "numberStr": "873",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 10936963,
+    "saleName": "Heavy Equipment",
+    "yards": [
+      {
+        "number": 873,
+        "name": "Heavy Equipment",
+        "mileAway": 0,
+        "numberStr": "873",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115091,
+    "saleName": "St Helens",
+    "yards": [
+      {
+        "number": 428,
+        "name": "St Helens",
+        "mileAway": 0,
+        "numberStr": "428",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114839,
+    "saleName": "Belfast",
+    "yards": [
+      {
+        "number": 422,
+        "name": "Belfast",
+        "mileAway": 0,
+        "numberStr": "422",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114843,
+    "saleName": "Belfast",
+    "yards": [
+      {
+        "number": 422,
+        "name": "Belfast",
+        "mileAway": 0,
+        "numberStr": "422",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115143,
+    "saleName": "St Helens",
+    "yards": [
+      {
+        "number": 428,
+        "name": "St Helens",
+        "mileAway": 0,
+        "numberStr": "428",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114787,
+    "saleName": "Belfast",
+    "yards": [
+      {
+        "number": 422,
+        "name": "Belfast",
+        "mileAway": 0,
+        "numberStr": "422",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 10936971,
+    "saleName": "Heavy Equipment",
+    "yards": [
+      {
+        "number": 873,
+        "name": "Heavy Equipment",
+        "mileAway": 0,
+        "numberStr": "873",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758697200000,
+      "dateAsInt": 20250924
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115147,
+    "saleName": "St Helens",
+    "yards": [
+      {
+        "number": 428,
+        "name": "St Helens",
+        "mileAway": 0,
+        "numberStr": "428",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113539,
+    "saleName": "Sandwich",
+    "yards": [
+      {
+        "number": 403,
+        "name": "Sandwich",
+        "mileAway": 0,
+        "numberStr": "403",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758006000000,
+      "dateAsInt": 20250916
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114319,
+    "saleName": "Whitburn",
+    "yards": [
+      {
+        "number": 412,
+        "name": "Whitburn",
+        "mileAway": 0,
+        "numberStr": "412",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114791,
+    "saleName": "Belfast",
+    "yards": [
+      {
+        "number": 422,
+        "name": "Belfast",
+        "mileAway": 0,
+        "numberStr": "422",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758610800000,
+      "dateAsInt": 20250923
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113595,
+    "saleName": "Sandwich",
+    "yards": [
+      {
+        "number": 403,
+        "name": "Sandwich",
+        "mileAway": 0,
+        "numberStr": "403",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114323,
+    "saleName": "Whitburn",
+    "yards": [
+      {
+        "number": 412,
+        "name": "Whitburn",
+        "mileAway": 0,
+        "numberStr": "412",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114639,
+    "saleName": "Wolverhampton",
+    "yards": [
+      {
+        "number": 419,
+        "name": "Wolverhampton",
+        "mileAway": 0,
+        "numberStr": "419",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758783600000,
+      "dateAsInt": 20250925
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114267,
+    "saleName": "Whitburn",
+    "yards": [
+      {
+        "number": 412,
+        "name": "Whitburn",
+        "mileAway": 0,
+        "numberStr": "412",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11113591,
+    "saleName": "Sandwich",
+    "yards": [
+      {
+        "number": 403,
+        "name": "Sandwich",
+        "mileAway": 0,
+        "numberStr": "403",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "10:00 AM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115047,
+    "saleName": "Corby",
+    "yards": [
+      {
+        "number": 425,
+        "name": "Corby",
+        "mileAway": 0,
+        "numberStr": "425",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757660400000,
+      "dateAsInt": 20250912
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114991,
+    "saleName": "Corby",
+    "yards": [
+      {
+        "number": 425,
+        "name": "Corby",
+        "mileAway": 0,
+        "numberStr": "425",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757487600000,
+      "dateAsInt": 20250910
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114631,
+    "saleName": "Wolverhampton",
+    "yards": [
+      {
+        "number": 419,
+        "name": "Wolverhampton",
+        "mileAway": 0,
+        "numberStr": "419",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757574000000,
+      "dateAsInt": 20250911
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11115051,
+    "saleName": "Corby",
+    "yards": [
+      {
+        "number": 425,
+        "name": "Corby",
+        "mileAway": 0,
+        "numberStr": "425",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758265200000,
+      "dateAsInt": 20250919
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114995,
+    "saleName": "Corby",
+    "yards": [
+      {
+        "number": 425,
+        "name": "Corby",
+        "mileAway": 0,
+        "numberStr": "425",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758092400000,
+      "dateAsInt": 20250917
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114579,
+    "saleName": "Wolverhampton",
+    "yards": [
+      {
+        "number": 419,
+        "name": "Wolverhampton",
+        "mileAway": 0,
+        "numberStr": "419",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1757919600000,
+      "dateAsInt": 20250915
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  },
+  {
+    "auctionId": 11114635,
+    "saleName": "Wolverhampton",
+    "yards": [
+      {
+        "number": 419,
+        "name": "Wolverhampton",
+        "mileAway": 0,
+        "numberStr": "419",
+        "saleType": ""
+      }
+    ],
+    "auctionDate": {
+      "date": 1758178800000,
+      "dateAsInt": 20250918
+    },
+    "startTime": "12:30 PM CET",
+    "isLive": false,
+    "salePlatform": "Copart UK"
+  }
+]

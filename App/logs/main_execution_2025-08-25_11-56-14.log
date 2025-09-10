@@ -1,0 +1,86 @@
+2025-08-25 10:56:14,892 - INFO - Attempting to run main.py at 11:56:14
+2025-08-25 10:56:14,899 - INFO - Current directory: C:\Users\UK-CST-09\Desktop\CopartProject\App
+Starting Copart automation process...
+Starting cookie creation process...
+Error running create_cookie.py: Command '['C:\\Python313\\python.exe', 'create_cookie.py']' returned non-zero exit status 1.
+Error output: Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\Desktop\CopartProject\App\create_cookie.py", line 29, in <module>
+    driver = uc.Chrome()
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 466, in __init__
+    super(Chrome, self).__init__(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        service=service,
+        ^^^^^^^^^^^^^^^^
+        options=options,
+        ^^^^^^^^^^^^^^^^
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\chrome\webdriver.py", line 47, in __init__
+    super().__init__(
+    ~~~~~~~~~~~~~~~~^
+        browser_name=DesiredCapabilities.CHROME["browserName"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        keep_alive=keep_alive,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\chromium\webdriver.py", line 69, in __init__
+    super().__init__(command_executor=executor, options=options)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 261, in __init__
+    self.start_session(capabilities)
+    ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 724, in start_session
+    super(selenium.webdriver.chrome.webdriver.WebDriver, self).start_session(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        capabilities
+        ^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 362, in start_session
+    response = self.execute(Command.NEW_SESSION, caps)["value"]
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\webdriver.py", line 454, in execute
+    self.error_handler.check_response(response)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\selenium\webdriver\remote\errorhandler.py", line 232, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.SessionNotCreatedException: Message: session not created: cannot connect to chrome at 127.0.0.1:52733
+from chrome not reachable; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#sessionnotcreatedexception
+Stacktrace:
+	GetHandleVerifier [0x0x3fffc3+65331]
+	GetHandleVerifier [0x0x400004+65396]
+	(No symbol) [0x0x1f3dc0]
+	(No symbol) [0x0x1e7cea]
+	(No symbol) [0x0x22cf06]
+	(No symbol) [0x0x2233df]
+	(No symbol) [0x0x223216]
+	(No symbol) [0x0x26cfc2]
+	(No symbol) [0x0x26c8da]
+	(No symbol) [0x0x2612d6]
+	(No symbol) [0x0x230910]
+	(No symbol) [0x0x231784]
+	GetHandleVerifier [0x0x6438b3+2439203]
+	GetHandleVerifier [0x0x63eae2+2419282]
+	GetHandleVerifier [0x0x42712a+225434]
+	GetHandleVerifier [0x0x416e08+159096]
+	GetHandleVerifier [0x0x41dd5d+187597]
+	GetHandleVerifier [0x0x407ad8+96840]
+	GetHandleVerifier [0x0x407c62+97234]
+	GetHandleVerifier [0x0x3f277a+9962]
+	BaseThreadInitThunk [0x0x7591fcc9+25]
+	RtlGetAppContainerNamedObjectPath [0x0x76fe82ae+286]
+	RtlGetAppContainerNamedObjectPath [0x0x76fe827e+238]
+
+Exception ignored in: <function Chrome.__del__ at 0x0000014F43D558A0>
+Traceback (most recent call last):
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 843, in __del__
+  File "C:\Users\UK-CST-09\AppData\Roaming\Python\Python313\site-packages\undetected_chromedriver\__init__.py", line 798, in quit
+OSError: [WinError 6] The handle is invalid
+
+Aborting: Cookie creation failed.
+2025-08-25 10:57:23,889 - INFO - main.py completed successfully at 11:57:23
+2025-08-25 10:57:23,890 - INFO - main.py execution completed, starting Flask server
